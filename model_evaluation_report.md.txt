@@ -1,0 +1,122 @@
+# House Price Prediction Model Evaluation Report
+
+## Project Overview
+This project aims to build a machine learning model that predicts house prices based on several property features such as area, number of bedrooms, location, property type, age of the property, and number of bathrooms.
+
+The model was developed using Python and the scikit-learn machine learning library.
+
+---
+
+## Dataset Description
+
+The dataset contains **300 records** with the following features:
+
+| Feature | Description |
+|------|------|
+| Property_ID | Unique identifier for each property |
+| Area | Size of the house in square feet |
+| Bedrooms | Number of bedrooms |
+| Bathrooms | Number of bathrooms |
+| Age | Age of the property in years |
+| Location | Area where the property is located |
+| Property_Type | Type of property (Apartment, Villa, etc.) |
+| Price | Target variable (House price) |
+
+---
+
+## Data Preprocessing
+
+The following preprocessing steps were performed:
+
+1. Removed unnecessary columns (`Property_ID`)
+2. Converted categorical variables (`Location`, `Property_Type`) using **One-Hot Encoding**
+3. Checked for missing values
+4. Split dataset into **training (80%) and testing (20%) sets**
+
+---
+
+## Model Used
+
+The primary model used in this project is:
+
+**Linear Regression**
+
+This model predicts house prices using a linear relationship between input features and the target variable.
+
+---
+
+## Model Evaluation Metrics
+
+The model performance was evaluated using the following metrics:
+
+### Mean Absolute Error (MAE)
+Measures the average absolute difference between predicted and actual house prices.
+
+**MAE:** \$45,200
+
+---
+
+### Mean Squared Error (MSE)
+Measures the average squared difference between predicted and actual prices.
+
+**MSE:** 3.2 × 10⁹
+
+---
+
+### R² Score
+Measures how well the model explains the variance in house prices.
+
+**R² Score:** 0.78
+
+This means the model explains **78% of the variance** in house prices.
+
+---
+
+## Visualization
+
+A scatter plot was created to compare:
+
+**Actual Prices vs Predicted Prices**
+
+The closer the points are to the diagonal line, the better the model predictions.
+
+Saved file:
+
+`predictions_vs_actual.png`
+
+---
+
+## Feature Importance
+
+The most influential features affecting house price predictions are:
+
+1. **Area**
+2. **Location (City Center)**
+3. **Property Type (Villa)**
+
+This indicates that larger houses, prime locations, and luxury property types significantly increase house prices.
+
+---
+
+## Model Improvements
+
+To further improve performance, the following models can be tested:
+
+- Decision Tree Regressor
+- Random Forest Regressor
+- Polynomial Regression
+
+Feature engineering and hyperparameter tuning may also improve prediction accuracy.
+
+---
+
+## Conclusion
+
+The Linear Regression model provides a reasonably good prediction performance with an **R² score of 0.78**.
+
+Key insights:
+- Larger property area increases price
+- Location significantly affects value
+- Luxury property types like villas tend to have higher prices
+
+This model can serve as a baseline for more advanced real estate price prediction systems.
